@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>लक्ष्मीतन्त्रम् — सृष्टि दर्शन | Lakshmi Tantram Visualizer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============= NAVIGATION ============= -->
+<nav class="nav">
+  <div class="nav-brand">
+    <span class="title">लक्ष्मीतन्त्रम्</span>
+    <span class="sub">Pancharatra Agama · Adhyaya 1–6 · Cosmic Creation Flow</span>
+  </div>
+  <div class="nav-tabs">
+    <button class="tab-btn active" data-tab="srishti">सृष्टि-प्रवाह</button>
+    <button class="tab-btn" data-tab="triaayam">त्रि-आयाम 3D</button>
+    <button class="tab-btn" data-tab="adhyaya">अध्याय दर्शन</button>
+    <button class="tab-btn" data-tab="patra">पात्र-परिचय</button>
+    <button class="tab-btn" data-tab="kosha">षट्-कोश</button>
+    <button class="tab-btn" data-tab="tattva">36 तत्त्व</button>
+  </div>
+</nav>
+
+<!-- ============= TAB 1: SRISHTI PRAVAH (FLOWCHART) ============= -->
+<section id="tab-srishti" class="tab-content active">
+  <div class="section-header">
+    <h1>सृष्टि-प्रवाह चित्र</h1>
+    <div class="subtitle">Pahle kaun aaya, phir kaun — Lakshmitantram ka Cosmic Creation Sequence</div>
+    <span class="shloka-ref">Adhyaya 1 to 6 · Pancharatra Agama · Animated Flowchart</span>
+  </div>
+
+  <div style="display:flex;gap:12px;margin-bottom:14px;flex-wrap:wrap;align-items:center">
+    <button class="btn" id="fc-anim-btn">▶ Animation Chalao</button>
+    <button class="btn" id="fc-show-btn">⚡ Sabhi Dikhao</button>
+    <span style="color:#888;font-size:12px">← Node pe click karo → details neeche</span>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 320px;gap:16px;align-items:start">
+    <div class="flowchart-container">
+      <canvas id="flowchart-canvas"></canvas>
+    </div>
+    <div class="node-info" id="fc-info-panel">
+      <p style="color:#666;text-align:center;margin-top:40px">↖ Kisi node pe click karo</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px;border-color:rgba(255,68,136,0.3)">
+    <h3>📖 Srishti Krama — Sankshipt (Quick Summary)</h3>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
+      <div style="background:rgba(255,215,0,0.08);border:1px solid rgba(255,215,0,0.25);border-radius:8px;padding:8px 12px;font-size:12px;line-height:1.7;flex:1;min-width:200px">
+        <b style="color:#FFD700">Adhyaya 1 — शास्त्रावतार</b><br>
+        Anasuya → Atri → Narada → Indra → <span style="color:#FF4488">Lakshmi</span><br>
+        <span style="color:#888">Knowledge descended from Devi to World</span>
+      </div>
+      <div style="background:rgba(255,153,51,0.08);border:1px solid rgba(255,153,51,0.25);border-radius:8px;padding:8px 12px;font-size:12px;line-height:1.7;flex:1;min-width:200px">
+        <b style="color:#FF9933">Adhyaya 2 — शुद्धमार्गप्रकाश</b><br>
+        Vasudev → <span style="color:#FF9933">षड्गुण</span> (6 Divine Powers)<br>
+        <span style="color:#888">Gyan · Aishwarya · Shakti · Bal · Virya · Teja</span>
+      </div>
+      <div style="background:rgba(68,255,136,0.06);border:1px solid rgba(68,255,136,0.2);border-radius:8px;padding:8px 12px;font-size:12px;line-height:1.7;flex:1;min-width:200px">
+        <b style="color:#44FF88">Adhyaya 3 — त्रैगुण्यप्रकाश</b><br>
+        <span style="color:#44FF88">Satva · Rajas · Tamas</span> ka Srishti mein bhumika<br>
+        <span style="color:#888">Karma → Unequal creation</span>
+      </div>
+      <div style="background:rgba(255,68,136,0.06);border:1px solid rgba(255,68,136,0.2);border-radius:8px;padding:8px 12px;font-size:12px;line-height:1.7;flex:1;min-width:200px">
+        <b style="color:#FF4488">Adhyaya 4 — महालक्ष्मी समुद्भूति</b><br>
+        4 Vyuha → <span style="color:#FFD700">Mahalakshmi</span> → <span style="color:#AA44FF">Mahamaya</span><br>
+        <span style="color:#888">Triguna-mayi origin, 3 names: Shri · Bhu · Neela</span>
+      </div>
+      <div style="background:rgba(68,204,255,0.06);border:1px solid rgba(68,204,255,0.2);border-radius:8px;padding:8px 12px;font-size:12px;line-height:1.7;flex:1;min-width:200px">
+        <b style="color:#44CCFF">Adhyaya 5 — प्राकृत सृष्टि</b><br>
+        Pradhana → Hiranyagarbha → Mahat → Ahankara<br>
+        → <span style="color:#44CCFF">Pancha-bhuta → Manu → Manava</span>
+      </div>
+      <div style="background:rgba(255,136,68,0.06);border:1px solid rgba(255,136,68,0.2);border-radius:8px;padding:8px 12px;font-size:12px;line-height:1.7;flex:1;min-width:200px">
+        <b style="color:#FF8844">Adhyaya 6 — षट्कोश प्रकाश</b><br>
+        6 Koshas → <span style="color:#FF8844">36 Tattvas</span> → Sampoorn Jagat<br>
+        <span style="color:#888">Shakti · Maya · Prasuti · Prakriti · Brahmanda · Jiva</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= TAB 2: 3D VIEW ============= -->
+<section id="tab-triaayam" class="tab-content">
+  <div class="section-header">
+    <h1>त्रि-आयाम ब्रह्माण्ड दर्शन</h1>
+    <div class="subtitle">3D Cosmic Hierarchy — Parabrahma se Manav tak · Drag to Rotate · Scroll to Zoom</div>
+    <span class="shloka-ref">Adhyaya 2–5 · Chatuh-Vyuha · Mahalakshmi · Srishti</span>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 280px;gap:16px;align-items:start">
+    <div id="three-container" style="height:600px;border-radius:14px;border:1px solid rgba(255,215,0,0.1);overflow:hidden;position:relative;background:#020108">
+      <p style="color:#444;text-align:center;margin-top:260px;font-size:13px">Loading 3D scene…</p>
+    </div>
+    <div>
+      <div class="card">
+        <h3>🌌 3D Mein Kya Dikhega</h3>
+        <div style="display:flex;flex-direction:column;gap:8px;font-size:12px">
+          <div style="padding:6px 10px;border-radius:6px;background:rgba(255,215,0,0.08);border-left:3px solid #FFD700">
+            <b style="color:#FFD700">☀ परब्रह्म</b> — Center mein glowing golden sphere. Pulsating light — "Anadi Param Tattva"
+          </div>
+          <div style="padding:6px 10px;border-radius:6px;background:rgba(255,68,136,0.08);border-left:3px solid #FF4488">
+            <b style="color:#FF4488">🌺 श्री लक्ष्मी</b> — Pink sphere orbiting Parabrahma. "Nitya-Shakti inseparable"
+          </div>
+          <div style="padding:6px 10px;border-radius:6px;background:rgba(100,100,255,0.08);border-left:3px solid #4488FF">
+            <b style="color:#4488FF">☸ चतुर्व्यूह</b> — 4 spheres (blue, red, cyan, orange) outer orbit. Vasudev · Sankarshana · Pradyumna · Aniruddha
+          </div>
+          <div style="padding:6px 10px;border-radius:6px;background:rgba(136,51,204,0.08);border-left:3px solid #8833CC">
+            <b style="color:#8833CC">🌙 महामाया</b> — Purple far orbit. Prakrit Srishti ki adhishthatri
+          </div>
+          <div style="padding:6px 10px;border-radius:6px;background:rgba(68,204,255,0.08);border-left:3px solid #44CCFF">
+            <b style="color:#44CCFF">🌍 सृष्टि</b> — Outer cyan sphere. Physical creation
+          </div>
+          <div style="padding:6px 10px;border-radius:6px;background:rgba(255,170,68,0.08);border-left:3px solid #FFAA44">
+            <b style="color:#FFAA44">✨ 36 तत्त्व</b> — Glowing particles around the system
+          </div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:0">
+        <h3>🎮 Controls</h3>
+        <p style="font-size:12px;color:#888;line-height:1.8">
+          🖱️ <b style="color:#FFF">Drag</b> = Rotate the scene<br>
+          🖱️ <b style="color:#FFF">Scroll</b> = Zoom in/out<br>
+          🖱️ <b style="color:#FFF">Right-drag</b> = Pan<br>
+          📱 <b style="color:#FFF">Touch</b> = Pinch to zoom
+        </p>
+        <p style="font-size:11px;color:#555;margin-top:8px">Yeh 3D scene Lakshmitantram ke Adhyaya 2-5 ka cosmic model hai — Parabrahma center mein, baaki sab us par nirbhar hain.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= TAB 3: ADHYAYA DARSHAN ============= -->
+<section id="tab-adhyaya" class="tab-content">
+  <div class="section-header">
+    <h1>अध्याय दर्शन</h1>
+    <div class="subtitle">Lakshmitantram — Chapter 1 to 6 · Content, Characters, Key Shlokas</div>
+  </div>
+
+  <div class="adhyaya-grid" id="adhyaya-grid"></div>
+</section>
+
+<!-- ============= TAB 4: PATRA PARICHAY (Characters) ============= -->
+<section id="tab-patra" class="tab-content">
+  <div class="section-header">
+    <h1>पात्र-परिचय</h1>
+    <div class="subtitle">Pahle kaun aaya — Complete Character & Entity Sequence</div>
+    <span class="shloka-ref">Adhyaya 1 ka Frame Story + Cosmic Entities from All 6 Chapters</span>
+  </div>
+
+  <div class="card" style="margin-bottom:20px;border-color:rgba(255,68,136,0.3)">
+    <h3>📖 Adhyaya 1 — Frame Story: Pehle Kaun Aaya?</h3>
+    <p style="font-size:12px;color:#888;margin-bottom:12px">Yeh katha ek ke baad ek chain mein aati hai — jaise river flows</p>
+    <div style="display:flex;flex-direction:column;gap:0">
+      <div style="display:flex;align-items:center;gap:0">
+        <div style="display:flex;flex-direction:column;align-items:center;gap:0;width:40px;flex-shrink:0">
+          <div style="width:2px;flex:1;background:rgba(255,215,0,0.2)"></div>
+        </div>
+        <div style="width:100%"></div>
+      </div>
+    </div>
+    <div id="char-timeline"></div>
+  </div>
+
+  <div class="card" style="border-color:rgba(170,68,255,0.3)">
+    <h3>🌌 Cosmic Entities — Srishti Krama</h3>
+    <p style="font-size:12px;color:#888;margin-bottom:12px">Kaunsa tattva pehle prakat hua (Adhyaya 2–5 ke anusar)</p>
+    <div id="cosmic-timeline"></div>
+  </div>
+</section>
+
+<!-- ============= TAB 5: SHATKOSHA ============= -->
+<section id="tab-kosha" class="tab-content">
+  <div class="section-header">
+    <h1>षट्-कोश दर्शन</h1>
+    <div class="subtitle">Adhyaya 6 — 6 Layers of Existence · Har Kosha mein kya hai</div>
+    <span class="shloka-ref">Lakshmitantram 6.1–71</span>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start">
+    <div>
+      <p style="color:#AAA;font-size:13px;margin-bottom:14px;line-height:1.7">
+        Lakshmitantram ke Adhyaya 6 mein bataya gaya hai ki sampoorn jagat <b style="color:#FFD700">6 Koshas (sheaths/layers)</b> mein sthit hai.
+        Ye Koshas ek ke andar ek hain — jaise pyaaz ki parten. Sabse upar Shakti-Kosha (highest), sabse neeche Jiva-deha-Kosha (individual body).
+        Inme total <b style="color:#FF8844">36 Tattvas</b> hain.
+      </p>
+      <canvas id="kosha-canvas" width="400" height="480" style="border-radius:12px;max-width:100%"></canvas>
+    </div>
+    <div>
+      <div class="kosha-stack" id="kosha-stack"></div>
+      <div class="card" style="margin-top:14px;border-color:rgba(255,136,68,0.3)">
+        <h3>🔢 Total Tattva Count</h3>
+        <p style="font-size:13px;color:#AAA;line-height:1.8">
+          In 6 Koshas mein <b style="color:#FF8844">36 Tattvas</b> hain jo sampoorn jagat ka nirman karte hain.<br>
+          <span style="color:#888;font-size:12px">Shakti se lekar Prithvi Tattva tak — yahi Srishti ka complete physics hai!</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= TAB 6: 36 TATTVAS ============= -->
+<section id="tab-tattva" class="tab-content">
+  <div class="section-header">
+    <h1>36 तत्त्व</h1>
+    <div class="subtitle">Lakshmitantram ke Adhyaya 6 ke anusar — Sampoorn Jagat ke Building Blocks</div>
+    <span class="shloka-ref">Shatkosha mein sthit 36 Tattvas · Suddha to Sthool</span>
+  </div>
+
+  <div class="card" style="margin-bottom:16px;border-color:rgba(255,170,68,0.3)">
+    <p style="font-size:13px;color:#AAA;line-height:1.8">
+      Lakshmitantram ke anusar <b style="color:#FFD700">36 Tattvas</b> jagat ka mool dhaacha hain — Shiva (sabse subtle) se Prithvi (sabse sthool) tak.
+      Yeh Kashmir Shaivism ke 36 tattvas se milte hain. In sabka sthan 6 Koshas mein hai.
+    </p>
+  </div>
+
+  <div id="tattva-levels"></div>
+</section>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="js/data.js"></script>
+<script src="js/flowchart.js"></script>
+<script src="js/three_scene.js"></script>
+
+<script>
+// ---- TAB SWITCHING ----
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-content').forEach(s => s.classList.remove('active'));
+    btn.classList.add('active');
+    const tab = btn.dataset.tab;
+    document.getElementById('tab-' + tab).classList.add('active');
+  });
+});
+
+// ---- ADHYAYA GRID ----
+function buildAdhyayaGrid() {
+  const grid = document.getElementById('adhyaya-grid');
+  if (!grid) return;
+  LT.ADHYAYAS.forEach(adh => {
+    const card = document.createElement('div');
+    card.className = 'adhyaya-card';
+    const charHtml = adh.characters.length ? `
+      <div style="margin-top:12px">
+        <div style="font-size:11px;color:#888;margin-bottom:6px">पात्र (Characters in order)</div>
+        <div class="char-list">
+          ${adh.characters.map(ch => `
+            <div class="char-item" style="border-color:${ch.color}">
+              <div class="char-seq" style="background:${ch.color}22;color:${ch.color}">${ch.seq}</div>
+              <div>
+                <div class="char-name" style="color:${ch.color}">${ch.name}</div>
+                <div class="char-role">${ch.role}</div>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    ` : '';
+
+    const koshaHtml = adh.koshas ? `
+      <div style="margin-top:12px">
+        ${adh.koshas.map((k,i) => `
+          <div style="display:flex;gap:8px;align-items:center;padding:5px 0;border-bottom:1px solid rgba(255,255,255,0.05)">
+            <div style="width:18px;height:18px;border-radius:50%;background:${k.color}22;border:1px solid ${k.color};display:flex;align-items:center;justify-content:center;font-size:9px;color:${k.color};flex-shrink:0">${i+1}</div>
+            <div><span style="color:${k.color};font-family:'Noto Sans Devanagari',serif;font-size:13px">${k.name}</span><div style="font-size:11px;color:#888;margin-top:1px">${k.tattvas.slice(0,60)}...</div></div>
+          </div>
+        `).join('')}
+      </div>
+    ` : '';
+
+    const shlokaHtml = adh.key_shlokas.length ? `
+      <div style="margin-top:10px">
+        ${adh.key_shlokas.map(s => `
+          <div class="shloka-box">
+            <div class="shloka-san">${s.text}</div>
+            <div class="shloka-meaning">→ ${s.meaning}</div>
+          </div>
+        `).join('')}
+      </div>
+    ` : '';
+
+    card.innerHTML = `
+      <div class="ac-header" style="border-color:${adh.color}22">
+        <span class="ac-icon">${adh.icon}</span>
+        <div>
+          <span class="ac-num">${adh.name} · Book Page ${adh.book_page}</span>
+          <div class="ac-title" style="color:${adh.color}">${adh.title}</div>
+          <div style="font-size:11px;color:#888;font-style:italic">${adh.en_title}</div>
+        </div>
+      </div>
+      <div class="ac-body">
+        <div class="ac-summary">${adh.summary}</div>
+        <div class="ac-flow">${adh.flow_summary}</div>
+        ${charHtml}${koshaHtml}${shlokaHtml}
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+// ---- CHARACTER TIMELINE ----
+function buildCharTimeline() {
+  const el = document.getElementById('char-timeline');
+  if (!el) return;
+  const adh1 = LT.ADHYAYAS[0];
+  let html = '<div style="display:flex;flex-direction:column;gap:0">';
+  adh1.characters.forEach((ch, i) => {
+    const isLast = i === adh1.characters.length - 1;
+    html += `
+      <div style="display:flex;gap:0;align-items:stretch">
+        <div style="display:flex;flex-direction:column;align-items:center;width:50px;flex-shrink:0">
+          <div style="width:32px;height:32px;border-radius:50%;background:${ch.color}22;border:2px solid ${ch.color};display:flex;align-items:center;justify-content:center;font-weight:bold;color:${ch.color};font-size:14px;flex-shrink:0">${ch.seq}</div>
+          ${!isLast ? `<div style="width:2px;flex:1;background:linear-gradient(to bottom,${ch.color}88,rgba(255,255,255,0.1));min-height:30px;margin-top:4px"></div>` : ''}
+        </div>
+        <div style="padding:0 12px 16px;flex:1">
+          <div style="font-family:'Noto Sans Devanagari',serif;font-size:16px;font-weight:600;color:${ch.color};margin-bottom:4px">${ch.name}</div>
+          <div style="font-size:13px;color:#AAA;line-height:1.6">${ch.role}</div>
+        </div>
+      </div>
+    `;
+  });
+  html += `
+    <div style="display:flex;gap:0;align-items:center">
+      <div style="width:50px;display:flex;justify-content:center">
+        <div style="width:28px;height:28px;border-radius:50%;background:rgba(255,215,0,0.2);border:2px solid #FFD700;display:flex;align-items:center;justify-content:center;font-size:14px">📜</div>
+      </div>
+      <div style="padding:0 12px;font-size:12px;color:#FFD700">→ Yahi hai <b>लक्ष्मीतन्त्रम्</b> — Divine knowledge descended to Earth!</div>
+    </div>
+  `;
+  html += '</div>';
+  el.innerHTML = html;
+}
+
+// ---- COSMIC TIMELINE ----
+function buildCosmicTimeline() {
+  const el = document.getElementById('cosmic-timeline');
+  if (!el) return;
+  const entities = LT.CREATION_FLOW;
+  let html = '<div style="display:flex;flex-direction:column;gap:0">';
+  entities.forEach((ent, i) => {
+    const isLast = i === entities.length - 1;
+    html += `
+      <div style="display:flex;gap:0;align-items:stretch">
+        <div style="display:flex;flex-direction:column;align-items:center;width:50px;flex-shrink:0">
+          <div style="width:32px;height:32px;border-radius:50%;background:${ent.color}22;border:2px solid ${ent.color};display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0">${ent.symbol}</div>
+          ${!isLast ? `<div style="width:2px;flex:1;background:linear-gradient(to bottom,${ent.color}88,rgba(255,255,255,0.05));min-height:24px;margin-top:4px"></div>` : ''}
+        </div>
+        <div style="padding:0 12px 12px;flex:1">
+          <div style="font-family:'Noto Sans Devanagari',serif;font-size:14px;font-weight:600;color:${ent.color};margin-bottom:2px">${ent.name}
+            <span style="font-size:10px;color:#666;font-family:Rajdhani,sans-serif;font-weight:400;margin-left:6px">Adhyaya ${ent.adhyaya} | ${ent.shloka}</span>
+          </div>
+          <div style="font-size:12px;color:#888;line-height:1.5">${ent.desc.slice(0, 100)}${ent.desc.length > 100 ? '…' : ''}</div>
+        </div>
+      </div>
+    `;
+  });
+  html += '</div>';
+  el.innerHTML = html;
+}
+
+// ---- SHATKOSHA ----
+function buildKosha() {
+  const stack = document.getElementById('kosha-stack');
+  if (!stack) return;
+  const adh6 = LT.ADHYAYAS[5];
+  adh6.koshas.forEach((k, i) => {
+    const div = document.createElement('div');
+    div.className = 'kosha-layer';
+    div.style.background = `${k.color}08`;
+    div.innerHTML = `
+      <div class="kosha-num" style="background:${k.color}22;color:${k.color}">${i+1}</div>
+      <div>
+        <div class="kosha-name" style="color:${k.color}">${k.name}</div>
+        <div class="kosha-tattvas">${k.tattvas}</div>
+      </div>
+    `;
+    stack.appendChild(div);
+  });
+
+  // Draw Kosha diagram on canvas
+  const canvas = document.getElementById('kosha-canvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+  const cx = W / 2, cy = H / 2;
+  const colors = adh6.koshas.map(k => k.color);
+  const names = adh6.koshas.map(k => k.name);
+  const maxR = Math.min(cx, cy) - 20;
+
+  ctx.fillStyle = '#0a0208';
+  ctx.fillRect(0, 0, W, H);
+
+  // Draw concentric ellipses (Koshas)
+  for (let i = 5; i >= 0; i--) {
+    const r = maxR * (0.3 + 0.12 * (5 - i));
+    ctx.save();
+    ctx.beginPath();
+    ctx.ellipse(cx, cy, r, r * 0.6, 0, 0, Math.PI * 2);
+    ctx.fillStyle = colors[i] + '18';
+    ctx.strokeStyle = colors[i] + 'CC';
+    ctx.lineWidth = 1.5;
+    ctx.fill();
+    ctx.stroke();
+
+    // Label
+    ctx.fillStyle = colors[i];
+    ctx.font = 'bold 11px "Noto Sans Devanagari", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(names[i], cx, cy - r * 0.6 + 12);
+    ctx.restore();
+  }
+
+  // Center dot = Param Shakti
+  ctx.save();
+  ctx.beginPath();
+  ctx.arc(cx, cy, 8, 0, Math.PI * 2);
+  ctx.fillStyle = '#FFD700';
+  ctx.shadowColor = '#FFD700';
+  ctx.shadowBlur = 20;
+  ctx.fill();
+  ctx.restore();
+
+  ctx.fillStyle = '#FFD700';
+  ctx.font = 'bold 11px Rajdhani, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('परम शक्ति', cx, cy + 18);
+}
+
+// ---- 36 TATTVAS ----
+function buildTattvas() {
+  const el = document.getElementById('tattva-levels');
+  if (!el) return;
+  const groups = {};
+  LT.TATTVAS_36.forEach(t => {
+    if (!groups[t.level]) groups[t.level] = [];
+    groups[t.level].push(t);
+  });
+
+  const levelColors = {
+    'Suddha':       { color: '#FFD700', label: 'सुद्ध तत्त्व (Pure)', desc: 'Highest — beyond Maya' },
+    'Maya':         { color: '#AA44FF', label: 'माया तत्त्व',         desc: 'Limitation principles' },
+    'Prakriti':     { color: '#44AA88', label: 'प्रकृति तत्त्व',      desc: 'Material intelligence' },
+    'Jnanendriya':  { color: '#44CCFF', label: 'ज्ञानेन्द्रिय',       desc: 'Sense organs (knowing)' },
+    'Karmendriya':  { color: '#FF6644', label: 'कर्मेन्द्रिय',        desc: 'Action organs' },
+    'Tanmatra':     { color: '#88FF88', label: 'तन्मात्र',           desc: 'Subtle sense essences' },
+    'Panchabuta':   { color: '#AACCFF', label: 'पञ्चभूत',           desc: '5 Gross elements' },
+  };
+
+  Object.entries(groups).forEach(([level, tattvas]) => {
+    const info = levelColors[level] || { color: '#AAA', label: level, desc: '' };
+    const div = document.createElement('div');
+    div.style.marginBottom = '14px';
+    div.innerHTML = `
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+        <div style="height:2px;flex:1;background:${info.color}44"></div>
+        <div style="font-size:13px;font-weight:600;color:${info.color};font-family:'Noto Sans Devanagari',serif;white-space:nowrap">${info.label}</div>
+        <div style="font-size:11px;color:#666;white-space:nowrap">${info.desc}</div>
+        <div style="height:2px;flex:1;background:${info.color}44"></div>
+      </div>
+      <div class="tattva-grid">
+        ${tattvas.map(t => `
+          <div class="tattva-chip" style="color:${t.color};border-color:${t.color}44;background:${t.color}11">
+            <span class="tattva-num">${t.num}</span>
+            ${t.name}
+          </div>
+        `).join('')}
+      </div>
+    `;
+    el.appendChild(div);
+  });
+}
+
+// ---- INIT ALL ----
+buildAdhyayaGrid();
+buildCharTimeline();
+buildCosmicTimeline();
+buildKosha();
+buildTattvas();
+</script>
+</body>
+</html>

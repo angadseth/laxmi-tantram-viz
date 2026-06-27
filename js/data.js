@@ -1,0 +1,413 @@
+// ================================================================
+// LAKSHMI TANTRAM — Data for Adhyaya 1-6
+// Pancharatra Agama | Dr. Sudhakar Malaviya edition
+// ================================================================
+
+const LT = {
+
+  // ---------------------------------------------------------------
+  // COSMIC CREATION FLOW — Who came first, then who came next
+  // ---------------------------------------------------------------
+  CREATION_FLOW: [
+    {
+      id: 'parabrahma',
+      level: 0,
+      name: 'परब्रह्म वासुदेव',
+      hinglish: 'Parabrahma Vasudev',
+      desc: 'Anadi (beginningless), Nirakar (formless), Sarvavyapi (omnipresent). Sampoorn jagat ki Aatma — Hansa Narayana. Inka koi mool nahi, ye sab ka mool hain.',
+      adhyaya: 2,
+      shloka: '2.5-7',
+      color: '#FFD700',
+      glow: '#FFF8DC',
+      symbol: '🔱',
+      english: 'Supreme Being — Absolute consciousness, the source of all',
+      children: ['shadgunya', 'srishakti']
+    },
+    {
+      id: 'shadgunya',
+      level: 1,
+      name: 'षड्गुण्य',
+      hinglish: 'Shadgunya — 6 Divine Qualities',
+      desc: '6 Divine qualities of Vasudev: 1.Gyan (ज्ञान) 2.Aishwarya (ऐश्वर्य) 3.Shakti (शक्ति) 4.Bal (बल) 5.Virya (वीर्य) 6.Teja (तेज)',
+      adhyaya: 2,
+      shloka: '2.15-20',
+      color: '#FF9933',
+      glow: '#FFD580',
+      symbol: '⚡',
+      english: '6 Divine Attributes of Vasudev — the fundamental powers',
+      children: ['vyuha_vasudev']
+    },
+    {
+      id: 'srishakti',
+      level: 1,
+      name: 'श्री-शक्ति (लक्ष्मी)',
+      hinglish: 'Shri-Shakti — Eternal Lakshmi',
+      desc: 'Bhagavan ki nitya-shashat Shakti. Vasudev se kabhee alag nahi. Jaise chandni chandra se alag nahi. Wahi Mahalakshmi hain — Srishti, Palan, Sanhaar ki shakti.',
+      adhyaya: 1,
+      shloka: '2.15',
+      color: '#FF4488',
+      glow: '#FFAACC',
+      symbol: '🪷',
+      english: 'Eternal Shakti of Vasudev — inseparable divine power',
+      children: ['chatuh_vyuha']
+    },
+    {
+      id: 'chatuh_vyuha',
+      level: 2,
+      name: 'चतुर्व्यूह',
+      hinglish: 'Chaturvyuha — 4 Cosmic Forms',
+      desc: 'Parabrahma 4 Vyuha roopon mein prakat hote hain — har ek mein 2 gunas unmesh hote hain (unfold): Vasudev(Gyan+Shakti), Sankarshana(Bal+Aishwarya), Pradyumna(Virya+Gyan), Aniruddha(Teja+Bal)',
+      adhyaya: 4,
+      shloka: '4.1-15',
+      color: '#AA44FF',
+      glow: '#CC88FF',
+      symbol: '🌀',
+      english: '4 Manifestation forms — each expresses 2 of the 6 divine qualities',
+      children: ['vasudev_vyuha', 'sankarshana', 'pradyumna', 'aniruddha']
+    },
+    {
+      id: 'vasudev_vyuha',
+      level: 3,
+      name: 'वासुदेव व्यूह',
+      hinglish: 'Vasudev Vyuha',
+      desc: 'Shan-tavs­tha (Shanta-avastha) — Gyan + Shakti. Prakash swaroop. Param chintan, jagat ki atma.',
+      adhyaya: 4,
+      shloka: '4.2-5',
+      color: '#4488FF',
+      glow: '#88BBFF',
+      symbol: '☸',
+      english: 'Vasudev Vyuha — Knowledge + Potency. The supreme witness state.',
+      children: ['mahalakshmi']
+    },
+    {
+      id: 'sankarshana',
+      level: 3,
+      name: 'सङ्कर्षण व्यूह',
+      hinglish: 'Sankarshana Vyuha',
+      desc: 'Bal + Aishwarya. Sushupti-avastha (deep sleep state of cosmos). Pralaya-shakti. Jivas ka samhara karke re-absorption karta hai.',
+      adhyaya: 4,
+      shloka: '4.6-9',
+      color: '#FF4444',
+      glow: '#FF8888',
+      symbol: '🐍',
+      english: 'Sankarshana Vyuha — Strength + Sovereignty. Cosmic dissolution power.',
+      children: ['prakrita_srishti']
+    },
+    {
+      id: 'pradyumna',
+      level: 3,
+      name: 'प्रद्युम्न व्यूह',
+      hinglish: 'Pradyumna Vyuha',
+      desc: 'Virya + Gyan. Svapna-avastha (dream state of cosmos). Dharma ki rachna karta hai — shubh karma ki prerana.',
+      adhyaya: 4,
+      shloka: '4.10-12',
+      color: '#44AAFF',
+      glow: '#88CCFF',
+      symbol: '🏹',
+      english: 'Pradyumna Vyuha — Virility + Knowledge. Cosmic dream state, creates dharmic structures.',
+      children: []
+    },
+    {
+      id: 'aniruddha',
+      level: 3,
+      name: 'अनिरुद्ध व्यूह',
+      hinglish: 'Aniruddha Vyuha',
+      desc: 'Teja + Bal. Jagrit-avastha (waking state of cosmos). Srishti ki raksha, Avataron ka udgam sthaan.',
+      adhyaya: 4,
+      shloka: '4.13-15',
+      color: '#FF8800',
+      glow: '#FFAA44',
+      symbol: '🛡',
+      english: 'Aniruddha Vyuha — Splendour + Strength. Waking state, source of Avatars.',
+      children: []
+    },
+    {
+      id: 'mahalakshmi',
+      level: 4,
+      name: 'महालक्ष्मी',
+      hinglish: 'Mahalakshmi — Triguna Swaroop',
+      desc: 'Vyuhon se Mahalakshmi ka udgam hota hai. Teen gunas se yukt — Satva, Rajas, Tamas. Sabhi shaktiyaan inh mein samaahit hain. Inka teen naam: Shri, Bhu, Neela.',
+      adhyaya: 4,
+      shloka: '4.20-30',
+      color: '#FFD700',
+      glow: '#FFF8DC',
+      symbol: '🌺',
+      english: 'Mahalakshmi — emerges from the Vyuhas, possesses all three Gunas',
+      children: ['triguna', 'mahamaya']
+    },
+    {
+      id: 'triguna',
+      level: 5,
+      name: 'त्रि-गुण',
+      hinglish: 'Tri-Guna — 3 Cosmic Qualities',
+      desc: 'Gyan → Satva, Aishwarya → Rajas, Shakti → Tamas mein parinaamit hoti hai. Ye teen gunas hi jagat ki sari cheezein banate hain.',
+      adhyaya: 3,
+      shloka: '3.1-10',
+      color: '#66FF88',
+      glow: '#AAFFCC',
+      symbol: '☯',
+      english: 'Three Gunas: Satva (purity), Rajas (activity), Tamas (inertia)',
+      children: ['mahamaya']
+    },
+    {
+      id: 'mahamaya',
+      level: 6,
+      name: 'महामाया',
+      hinglish: 'Mahamaya — The Great Illusion',
+      desc: 'Mahalakshmi se Mahamaya ka avirBhav hota hai. Mahamaya hi Prakrit Srishti ki karta hai — Avidya ke karan jiv janam-mrityu chakra mein phasate hain. Isko Bhaddrakali, Kali, Durga bhi kehte hain.',
+      adhyaya: 4,
+      shloka: '4.44-50',
+      color: '#7744AA',
+      glow: '#BB88FF',
+      symbol: '🌙',
+      english: 'Mahamaya — emerges from Mahalakshmi, creates the material illusion',
+      children: ['prakrita_srishti']
+    },
+    {
+      id: 'prakrita_srishti',
+      level: 7,
+      name: 'प्राकृत सृष्टि',
+      hinglish: 'Prakrita Srishti — Material Creation',
+      desc: 'Sankarshana-amsha se teen Mithunatraya (divine couples) pragate hain. Phir srishti krama shuru: Pradhana → Kala → Hiranyagarbha → Mahat → Ahankara → Pancha-bhuta → Indriyas → Manu → Manava.',
+      adhyaya: 5,
+      shloka: '5.1-70',
+      color: '#44CCFF',
+      glow: '#88EEFF',
+      symbol: '🌍',
+      english: 'Material Creation — the complete sequence of cosmic manifestation',
+      children: ['pradhana', 'mithunatraya']
+    },
+    {
+      id: 'mithunatraya',
+      level: 8,
+      name: 'मिथुनत्रय',
+      hinglish: 'Mithunatraya — 3 Divine Couples',
+      desc: 'Sankarshana-amsha se 3 jode (stri-purush) pragate hain: 1.Dharma-Dhara 2.Kal-Kala 3.Vishnu-Lakshmi roopon mein. Ye Srishti ke prathama karaka hain.',
+      adhyaya: 5,
+      shloka: '5.3-10',
+      color: '#FF6699',
+      glow: '#FFAABB',
+      symbol: '👫',
+      english: '3 divine couples — male-female pairs from Sankarshana for creation',
+      children: []
+    },
+    {
+      id: 'pradhana',
+      level: 8,
+      name: 'Srishti Krama (सृष्टि क्रम)',
+      hinglish: 'Srishti Krama — Creation Sequence',
+      desc: 'Step by step creation: Pradhana (मूल प्रकृति) → Kala (काल/Time) → Hiranyagarbha (हिरण्यगर्भ) → Mahat (महत्/Cosmic Intellect) → Ahankara (अहंकार/Ego) → Pancha-Bhuta (5 elements) + Tanmatra + Indriya → Manu (मनु) → Manava (मानव/Humans)',
+      adhyaya: 5,
+      shloka: '5.40-70',
+      color: '#44AA88',
+      glow: '#88DDBB',
+      symbol: '🌱',
+      english: 'Step-by-step unfolding of all material reality from Pradhana',
+      children: ['shatkosha']
+    },
+    {
+      id: 'shatkosha',
+      level: 9,
+      name: 'षट्-कोश',
+      hinglish: 'Shatkosha — 6 Sheaths of Existence',
+      desc: 'Sari srishti 6 koshas (layers/sheaths) mein sthit hai: 1.Shakti-Kosha 2.Maya-Kosha 3.Prasuti-Kosha 4.Prakriti-Kosha 5.Brahmanda-Kosha 6.Jiva-deha-Kosha. Inme total 36 Tattva hain.',
+      adhyaya: 6,
+      shloka: '6.1-71',
+      color: '#FF8844',
+      glow: '#FFCC88',
+      symbol: '🏺',
+      english: '6 Cosmic sheaths containing all 36 Tattvas of existence',
+      children: ['tattvas']
+    },
+    {
+      id: 'tattvas',
+      level: 10,
+      name: '36 तत्त्व',
+      hinglish: '36 Tattvas — Elements of Existence',
+      desc: 'Shatkosha mein sthit 36 tattva: Shakti, Maya, Suddha-Vidya, Ishvara, Sadashiva (higher 5) + Prakriti, Purusha, Mahat, Ahankara (4) + 5 Tanmatra + 5 Bhuta + 5 Jnaneindriya + 5 Karmendriya + Manas + Kala + Niyati + Raga + Vidya + Kala. Inse hi sampoorn jagat bana hai.',
+      adhyaya: 6,
+      shloka: '6.60-71',
+      color: '#66AAFF',
+      glow: '#AACCFF',
+      symbol: '🔮',
+      english: '36 fundamental elements that constitute all of existence',
+      children: []
+    }
+  ],
+
+  // ---------------------------------------------------------------
+  // ADHYAYA SUMMARIES — Chapters 1-6
+  // ---------------------------------------------------------------
+  ADHYAYAS: [
+    {
+      num: 1,
+      name: 'प्रथम अध्याय',
+      title: 'शास्त्रावतार',
+      en_title: 'Shastraavtar — Descent of the Scripture',
+      book_page: 1,
+      color: '#FFD700',
+      icon: '📜',
+      summary: 'Frame story of the Lakshmitantram. Setting, characters, and how this divine knowledge flows from Lakshmi to the world.',
+      characters: [
+        { name: 'अनसूया', role: 'Atri Muni ki patni. Lakshmi-mahima sunna chahti hain.', seq: 1, color: '#FF88AA' },
+        { name: 'महर्षि अत्रि', role: 'Brahmarshi. Anasuya ka prashna sunkar Narada ki katha sunate hain.', seq: 2, color: '#FF9933' },
+        { name: 'नारद', role: 'Devarshi. Rishiyon ko yah purani katha sunate hain.', seq: 3, color: '#FFD700' },
+        { name: 'इन्द्र (शक्र)', role: 'Devaraj. Kshirasagar gaye, tapas kiya, Shri Devi se mahima varnana ki prarthana ki.', seq: 4, color: '#4488FF' },
+        { name: 'श्री लक्ष्मी', role: 'Swayam pragate hokar Indra ko Tantra ka gyaan deti hain — yahi Lakshmitantram hai!', seq: 5, color: '#FF4488' },
+      ],
+      key_shlokas: [
+        { num: 1, text: 'एको नारायणः श्रीमाननादिः पुष्करेक्षणः...', meaning: 'Ek Narayana hi Anadi, Padmakshan, Gyan-Aishwarya ke mahasagar hain.' },
+        { num: 45, text: 'एकैवैषा परा देवी बहुधा समुपास्यते...', meaning: 'Yah para Devi ek hi hai jo bahut prakar se poojai jati hai.' },
+      ],
+      flow_summary: 'Anasuya ne Atri se poocha → Atri ne Narada ki katha sunai → Narada ne bataya ki Indra ne Kshirasagar mein tapas ki → Shri Devi pragate hui → Tantra sunaya'
+    },
+    {
+      num: 2,
+      name: 'द्वितीय अध्याय',
+      title: 'शुद्धमार्गप्रकाश',
+      en_title: 'Shuddha Marg Prakash — The Pure Path Revealed',
+      book_page: 15,
+      color: '#FF9933',
+      icon: '☀️',
+      summary: 'Vasudev ki poorn mahima. Uske 6 divya gunas. Shuddha Srishti aur Chaturatya ka varnan.',
+      characters: [
+        { name: 'भगवान् वासुदेव', role: 'Parabrahma. Teen roopon mein: Para (supreme), Vyuha (cosmic), Vibhava (avatars)', seq: 1, color: '#FFD700' },
+        { name: 'लक्ष्मी', role: 'Vasudev ki sashwat shakti. Inse kabhi alag nahi.', seq: 2, color: '#FF4488' },
+      ],
+      key_shlokas: [
+        { num: '2.5-7', text: 'येन सोऽहंस्मृतो भावः परमात्मा सनातनः...', meaning: 'Jiskin yaad se Ahankar uthta hai, wahi Paramtma hai — Vasudeva, Vishnu, Narayana.' },
+        { num: '2.15', text: 'भवन्नारायणो देवो भायो लक्ष्मीरहं परा...', meaning: 'Bhavaan Narayana dev hain, aur mujh Lakshmi se badha koi nahi — Brahma Sanatan hai.' },
+      ],
+      flow_summary: 'Vasudev = Anadi Parabrahma → 6 Shadgunyas → Shuddha Srishti (4 levels) → Chatuh-Vyuha ka beej'
+    },
+    {
+      num: 3,
+      name: 'तृतीय अध्याय',
+      title: 'त्रैगुण्यप्रकाश',
+      en_title: 'Traigunya Prakash — Revelation of Three Gunas',
+      book_page: 29,
+      color: '#44FF88',
+      icon: '☯️',
+      summary: 'Teen gunas (Satva, Rajas, Tamas) ka srishti mein bhumika. Shuddha aur Ashuddha srishti ka prayojan. Karma se visham srishti kyon hoti hai.',
+      characters: [
+        { name: 'महालक्ष्मी', role: 'Triguna ka adhara. Gyan→Satva, Aishwarya→Rajas, Shakti→Tamas mein baant deti hai.', seq: 1, color: '#FFD700' },
+        { name: 'जीव (सभी प्राणी)', role: 'Karma ke anusar ashuddha srishti mein vibhajit hote hain.', seq: 2, color: '#88FF88' },
+      ],
+      key_shlokas: [
+        { num: '3.5', text: 'ज्ञानैश्वर्यशक्तीनां सत्त्वरजस्तमोरूपेण परिवृत्ति...', meaning: 'Gyan-Aishwarya-Shakti hi Satva-Rajas-Tamas roop mein parinaamit hoti hain.' },
+      ],
+      flow_summary: '6 Shadgunyas → 3 Gunas → Shuddha Srishti (balanced) + Ashuddha Srishti (karma-based viSham) → Sabhee jivoN ka janma'
+    },
+    {
+      num: 4,
+      name: 'चतुर्थ अध्याय',
+      title: 'महालक्ष्मी समुद्भूति',
+      en_title: 'Mahalakshmi Samudabhuti — Origin of Mahalakshmi',
+      book_page: 37,
+      color: '#FF4488',
+      icon: '🌺',
+      summary: 'Mahalakshmi ka kaise udgam hua. 4 Vyuhas mein 2-2 gunas. Mahalakshmi ke naam, roop. Mahamaya ka Mahalakshmi se avirBhav.',
+      characters: [
+        { name: 'वासुदेव व्यूह', role: 'Gyan + Shakti. Shanta avastha.', seq: 1, color: '#4488FF' },
+        { name: 'सङ्कर्षण व्यूह', role: 'Bal + Aishwarya. Sushupti (deep sleep).', seq: 2, color: '#FF4444' },
+        { name: 'प्रद्युम्न व्यूह', role: 'Virya + Gyan. Svapna (dream state).', seq: 3, color: '#44AAFF' },
+        { name: 'अनिरुद्ध व्यूह', role: 'Teja + Bal. Jagrit (waking state). Avatar source.', seq: 4, color: '#FF8800' },
+        { name: 'महालक्ष्मी', role: 'In 4 Vyuhon se pragate huin. Triguna-mayi, Vishva-mata.', seq: 5, color: '#FFD700' },
+        { name: 'महामाया', role: 'Mahalakshmi se pragate huin. Bhadrakali, Kali, Durga — Prakrit Srishti ki karta.', seq: 6, color: '#AA44FF' },
+      ],
+      key_shlokas: [
+        { num: '4.44-45', text: 'भद्रकाली समाख्याता मायाम्बर्वर्गुणात्मिका...', meaning: 'Bhadrakali — Kalaanuroop guna-swaroop, Sajan ki raksha, shatruan ka nash.' },
+      ],
+      flow_summary: 'Chatuh-Vyuha (4 forms) → Mahalakshmi (Triguna-swaroopa) → Mahamaya (Prakrit Srishti ki adhishthatri)'
+    },
+    {
+      num: 5,
+      name: 'पञ्चम अध्याय',
+      title: 'प्राकृत सृष्टि प्रकाश',
+      en_title: 'Prakrita Srishti Prakash — Material Creation Revealed',
+      book_page: 49,
+      color: '#44CCFF',
+      icon: '🌍',
+      summary: 'Sampoorn Srishti krama. Sankarshana se teen divine couples. Phir Pradhana se lekar Manav tak poori srishti ka sequential varnan.',
+      characters: [
+        { name: 'सङ्कर्षण', role: 'Mool Srishti-shakti. Issi se teen mithunatraya pragate.', seq: 1, color: '#FF4444' },
+        { name: 'मिथुनत्रय (3 जोड़े)', role: 'Teen stri-purush jode: Dharma-Dhara, Kal-Kala, Vishnu-Lakshmi-roop mein.', seq: 2, color: '#FF6699' },
+        { name: 'प्रधान (मूल प्रकृति)', role: 'Srishti ka mool padarth. Triguna ki avyakta avastha.', seq: 3, color: '#44AA88' },
+        { name: 'हिरण्यगर्भ', role: 'Brahma swaroop. Prana ka prathama roop. Srishti ka nirmata.', seq: 4, color: '#FFDD00' },
+        { name: 'महत् (बुद्धि)', role: 'Cosmic intellect. Srisiti ka pehla vikaar.', seq: 5, color: '#88AAFF' },
+        { name: 'अहंकार', role: '"Mein hoon" — ego principle. Inse Tanmatras aur Indriyas bante hain.', seq: 6, color: '#FF8844' },
+        { name: 'पञ्च भूत', role: '5 elements: Akash, Vayu, Agni, Jal, Prithvi. Inse puri duniya bani.', seq: 7, color: '#44FF88' },
+        { name: 'मनु / मानव', role: 'Manushya srishti — karma aur dharma ke adheen.', seq: 8, color: '#FFAA66' },
+      ],
+      key_shlokas: [
+        { num: '5.49', text: 'अवस्था: क्रमशो मे ताः सुषुप्तिस्वप्नजागरा:...', meaning: 'Sankarshana, Pradyumna, Aniruddha ki avasthain: Sushupti, Svapna, Jagrit — yahi teen gunas hain.' },
+      ],
+      flow_summary: 'Sankarshana → Mithunatraya (3 couples) → Pradhana → Kala → Hiranyagarbha → Mahat → Ahankara → Pancha-tanmatra → Pancha-bhuta + Indriyas → Manu → Manava'
+    },
+    {
+      num: 6,
+      name: 'षष्ठ अध्याय',
+      title: 'षट्कोश प्रकाश',
+      en_title: 'Shatkosha Prakash — Six Sheaths Revealed',
+      book_page: 64,
+      color: '#FF8844',
+      icon: '🏺',
+      summary: 'Sampoorn jagat 6 Koshas (layers) mein sthit hai. Har kosha mein alag-alag Tattvas hain. Total 36 Tattvas — inhi se sampoorn astitva bana hai.',
+      characters: [],
+      koshas: [
+        { name: 'शक्ति-कोश', color: '#FFD700', tattvas: 'Shakti tattva — Para Shakti ka aavaas. Mahalakshmi ka mool sthaan.' },
+        { name: 'माया-कोश', color: '#AA44FF', tattvas: 'Maya tattva — Avidya ka aavaas. Jiv ko bhram mein rakhta hai.' },
+        { name: 'प्रसूति-कोश', color: '#FF6699', tattvas: 'Shuddha Vidya, Ishvara, Sadashiva — creation ke ucha level.' },
+        { name: 'प्रकृति-कोश', color: '#44FF88', tattvas: 'Prakriti + Purusha — Srishti ka mool material. Sat, Raja, Tam.' },
+        { name: 'ब्रह्माण्ड-कोश', color: '#44AAFF', tattvas: 'Mahat, Ahankara, Pancha-Tanmatra, Pancha-Bhuta, Pancha-Indriya + Manas.' },
+        { name: 'जीव-देह-कोश', color: '#FFAA44', tattvas: 'Vyashti (individual) level. Har jeev ka sharira aur sukshma sharira isi mein.' },
+      ],
+      key_shlokas: [
+        { num: '6.1', text: 'षट्कोशप्रकाश — षण्णां कोशानां नामनिर्देश:', meaning: '6 Koshas ke naam: Shakti, Maya, Prasuti, Prakriti, Brahmanda, Jiva-deha.' },
+      ],
+      flow_summary: 'Shakti-Kosha (highest) → Maya-Kosha → Prasuti-Kosha → Prakriti-Kosha → Brahmanda-Kosha → Jiva-deha-Kosha (individual body) → 36 Tattvas total'
+    }
+  ],
+
+  // ---------------------------------------------------------------
+  // 36 TATTVAS
+  // ---------------------------------------------------------------
+  TATTVAS_36: [
+    { num: 1,  name: 'शिव', level: 'Suddha', color: '#FFFFFF' },
+    { num: 2,  name: 'शक्ति', level: 'Suddha', color: '#FFD700' },
+    { num: 3,  name: 'सदाशिव', level: 'Suddha', color: '#FFEEAA' },
+    { num: 4,  name: 'ईश्वर', level: 'Suddha', color: '#FFCC55' },
+    { num: 5,  name: 'शुद्ध-विद्या', level: 'Suddha', color: '#FFAA33' },
+    { num: 6,  name: 'माया', level: 'Maya', color: '#AA44FF' },
+    { num: 7,  name: 'काल', level: 'Maya', color: '#8833DD' },
+    { num: 8,  name: 'नियति', level: 'Maya', color: '#7722CC' },
+    { num: 9,  name: 'राग', level: 'Maya', color: '#6611BB' },
+    { num: 10, name: 'विद्या', level: 'Maya', color: '#5500AA' },
+    { num: 11, name: 'कला', level: 'Maya', color: '#440099' },
+    { num: 12, name: 'पुरुष', level: 'Prakriti', color: '#4488FF' },
+    { num: 13, name: 'प्रकृति', level: 'Prakriti', color: '#44AA88' },
+    { num: 14, name: 'महत्', level: 'Prakriti', color: '#55BBAA' },
+    { num: 15, name: 'अहंकार', level: 'Prakriti', color: '#66CCBB' },
+    { num: 16, name: 'मन', level: 'Prakriti', color: '#77DDCC' },
+    { num: 17, name: 'श्रोत्र', level: 'Jnanendriya', color: '#88EEDD' },
+    { num: 18, name: 'त्वचा', level: 'Jnanendriya', color: '#99FFEE' },
+    { num: 19, name: 'चक्षु', level: 'Jnanendriya', color: '#AAFFFF' },
+    { num: 20, name: 'रसना', level: 'Jnanendriya', color: '#BBFFFF' },
+    { num: 21, name: 'घ्राण', level: 'Jnanendriya', color: '#CCFFFF' },
+    { num: 22, name: 'वाक्', level: 'Karmendriya', color: '#FF6644' },
+    { num: 23, name: 'पाणि', level: 'Karmendriya', color: '#FF7755' },
+    { num: 24, name: 'पाद', level: 'Karmendriya', color: '#FF8866' },
+    { num: 25, name: 'पायु', level: 'Karmendriya', color: '#FF9977' },
+    { num: 26, name: 'उपस्थ', level: 'Karmendriya', color: '#FFAA88' },
+    { num: 27, name: 'शब्द', level: 'Tanmatra', color: '#66FF88' },
+    { num: 28, name: 'स्पर्श', level: 'Tanmatra', color: '#77FF99' },
+    { num: 29, name: 'रूप', level: 'Tanmatra', color: '#88FFAA' },
+    { num: 30, name: 'रस', level: 'Tanmatra', color: '#99FFBB' },
+    { num: 31, name: 'गन्ध', level: 'Tanmatra', color: '#AAFFCC' },
+    { num: 32, name: 'आकाश', level: 'Panchabuta', color: '#AACCFF' },
+    { num: 33, name: 'वायु', level: 'Panchabuta', color: '#BBDDFF' },
+    { num: 34, name: 'अग्नि', level: 'Panchabuta', color: '#FFEEBB' },
+    { num: 35, name: 'जल', level: 'Panchabuta', color: '#CCEEFF' },
+    { num: 36, name: 'पृथ्वी', level: 'Panchabuta', color: '#BBDDAA' },
+  ]
+};
